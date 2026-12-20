@@ -17,3 +17,8 @@
 ## Set subtracting_Python2.7.py
 ##### *Python 3*
 - Производит операцию вычитание числового множества (***set2***) из числового множества (***set1***)
+
+  
+## parseDataFromIPO_Python2.7.py
+##### *Python 3*
+- Парсинг данных из файла userData_FromAvaya_response.content.data
