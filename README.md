@@ -19,7 +19,7 @@
 
 
 ## Avaya_read_extensionsData.py
-* С помощью этого скрипта можно получить данные по Exteisions и их GUIDs из иситемы Avaya IP Office
+* С помощью этого скрипта можно получить данные по Exteisions и их GUIDs из ситемы Avaya IP Office
 
 
 ## Avaya_read_usersData_fromAPIandWEB_Pythin2.7.py
