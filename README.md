@@ -1,7 +1,7 @@
 # Python for Avaya IPO Server Edition v11
 написанное на Python для Avaya IPO Server Edition v11
 
-Данные с IPO читаются через API
+*Данные с IPO читаются через API*
 
 > *Более подробное описание действия и возможностей скриптов находятся в текстах самих скриптов*
 
@@ -24,6 +24,11 @@
 
 ## Avaya_read_usersData_fromAPIandWEB_Pythin2.7.py
 * С помощью этого скрипта можно получить данные по Users, и их GUIDs, из сиситемы Avaya IP Office
+
+
+## Avaya_usersFromIPOmanager_Python2.7.py
+* С помощью этого скрипта можно получить данные IPO по Users из файла Avaya_usersFromIPOmanager.xml
+> Сам файл надо предварительно получить из Avaya IPO manager -> меню Tools -> Export -> User
 
 
 ## Avaya_usersFromWeb_Pythin2.7.py
