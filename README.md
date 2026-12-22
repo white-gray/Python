@@ -1,4 +1,4 @@
-# Python API по Active Directory (AD)
+# Python API for Active Directory (AD)
 написанное на Python длясбора данных Active Directory (AD) по API
 
 > *Более подробное описание действия и возможностей скриптов находятся в текстах самих скриптов*
