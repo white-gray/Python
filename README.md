@@ -22,3 +22,8 @@
 ## parseDataFromIPO_Python2.7.py
 ##### *Python 3*
 - Парсинг данных из файла userData_FromAvaya_response.content.data
+
+  
+## Certificate_to_view.py
+##### *Python 3*
+- С помощью скрипта можно посмотреть сроки действия и другую инфо по файлу сертификата ( например *.crt* , *.pem*, *.der* )
